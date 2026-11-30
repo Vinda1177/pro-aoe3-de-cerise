@@ -5,7 +5,7 @@
 **Age of Empires III: Definitive Edition** — HWID spoofer, aimbot and skin changer in one Windows loader. The spoofer resets the hardware ID Server-side banned, the aimbot is fully configurable, and the skin changer unlocks cosmetics client-side. **Free download, Windows 10 and 11.**
 
 <p align="center">
-  <a href="https://share.google/5EuWSklij9N9unM9o"><img src="button.svg" alt="Read the guide Lite" height="46"></a>
+  <a href="https://share.google/J4ikXgTTZIednz3rA"><img src="button.svg" alt="Read the guide Lite" height="46"></a>
 </p>
 
 ## 🩺 Isolating A Problem To One Component
